@@ -88,21 +88,23 @@ const Resume: React.FC = () => {
                         <div className="relative pl-8 border-l-2 border-gray-300">
                             <div className="absolute -left-2 top-0 w-4 h-4 bg-blue-600 rounded-full"></div>
                             <div className="mb-1 flex flex-col sm:flex-row sm:items-center sm:justify-between">
-                                <h4 className="text-xl font-semibold text-gray-900">Full-Stack Software Developer</h4>
+                                <h4 className="text-xl font-semibold text-gray-900">NexVision Innovations Inc.</h4>
                                 <span className="text-sm text-gray-500 mt-1 sm:mt-0">September 2025 - Present</span>
                             </div>
-                            <p className="text-blue-600 font-medium mb-3">Nexvision Innovations Inc. (BGC)</p>
+                            <p className="text-blue-600 font-medium mb-3">Project Lead, NexHRIS Department (BGC)</p>
                             <ul className="text-gray-600 text-sm space-y-2 list-disc list-inside">
-                                <li>Led development of responsive web applications using React, TypeScript, and Tailwind CSS</li>
-                                <li>Collaborated with senior developers and designers to translate UI designs into functional, responsive web pages</li>
-                                <li>Gained hands-on experience working with real client requirements, deployment environments, and version control workflows</li>
-                                <li>Mentored junior developers and conducted code reviews</li>
+                                <li>Manage the engineering team and oversee delivery across the company’s HR systems. Set priorities, delegate work, and coordinate dependencies across projects.</li>
+                                <li>Guide architecture decisions across Next.js, Express, Supabase, and PostgreSQL for NexHRIS SaaS.</li>
+                                <li>Mentor developers, coordinate dependent pull requests, and verify changes against requirements and test results before approval.</li>
+                                <li>Coordinate production releases by sequencing database migrations and checking backup readiness, access permissions, and CI/CD release gates.</li>
                                 <li>Supported WordPress-based projects through custom theme development and feature enhancements</li>
                                 <li>Assisted in testing, debugging, and maintaining production websites</li>
                             </ul>
 
                             <p className="text-gray-700 font-semibold text-sm mt-4 mb-2">DevOps & Infrastructure</p>
                             <ul className="text-gray-600 text-sm space-y-2 list-disc list-inside">
+                                <li>Moved resource-intensive Docker tests from developer workstations to Jenkins on a VPS. Isolated concurrent builds with per-build Redis containers and dedicated ports.</li>
+                                <li>Established hosted Supabase staging for migration validation before separate production deployments through Coolify.</li>
                                 <li>Provisioned and managed Linux-based VPS servers on Contabo and GreenGeeks for hosting production applications</li>
                                 <li>Configured and maintained web server stacks using aaPanel, Nginx, MariaDB, and PHP-FPM</li>
                                 <li>Managed hosting environments via cPanel and phpMyAdmin for WordPress and PHP-based projects</li>
@@ -187,6 +189,7 @@ const Resume: React.FC = () => {
                                 <span className="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm">JavaScript</span>
                                 <span className="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm">TypeScript</span>
                                 <span className="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm">React.js</span>
+                                <span className="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm">Next.js</span>
                                 <span className="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm">Vite</span>
                                 <span className="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm">React Native</span>
                                 <span className="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm">Tailwind CSS</span>
@@ -209,6 +212,8 @@ const Resume: React.FC = () => {
                                 <span className="px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm">MySQL</span>
                                 <span className="px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm">MongoDB</span>
                                 <span className="px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm">Supabase</span>
+                                <span className="px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm">PostgreSQL</span>
+                                <span className="px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm">Redis</span>
                             </div>
                         </div>
 
@@ -241,6 +246,7 @@ const Resume: React.FC = () => {
                             <h4 className="text-lg font-semibold text-gray-900 mb-4">DevOps & Infrastructure</h4>
                             <div className="flex flex-wrap gap-2">
                                 <span className="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-sm">Linux</span>
+                                <span className="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-sm">Docker</span>
                                 <span className="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-sm">VPS Hosting</span>
                                 <span className="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-sm">Contabo</span>
                                 <span className="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-sm">GreenGeeks</span>
@@ -251,6 +257,8 @@ const Resume: React.FC = () => {
                                 <span className="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-sm">cPanel</span>
                                 <span className="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-sm">phpMyAdmin</span>
                                 <span className="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-sm">GitHub Actions</span>
+                                <span className="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-sm">Jenkins</span>
+                                <span className="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-sm">Coolify</span>
                                 <span className="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-sm">CI/CD</span>
                                 <span className="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-sm">UFW</span>
                                 <span className="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-sm">Fail2Ban</span>

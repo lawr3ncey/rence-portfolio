@@ -51,10 +51,33 @@ const Hero: React.FC = () => {
         <div className={`max-w-xl text-center md:text-left transition-all duration-1000 delay-400 ${
           isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-8'
         }`}>
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-2">Hello</h1>
-          <p className="text-gray-600 mb-6 font-bold text-base sm:text-lg">Here's what I can do</p>
+          <h1 className="mb-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
+            Technical Project Lead &amp; Full-Stack Engineer
+          </h1>
 
-          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mb-6">
+          <div className="space-y-3 text-sm leading-relaxed text-gray-600">
+            <p>
+              I lead the NexHRIS department at NexVision Innovations Inc., managing the engineering
+              team and overseeing delivery across the company’s HR and payroll systems.
+            </p>
+            <p>
+              On NexHRIS SaaS, I guide architecture across Next.js, Express, and PostgreSQL,
+              build automated test pipelines with Jenkins, and coordinate database migrations and production releases.
+            </p>
+          </div>
+
+          <a
+            href="#certifications"
+            className="my-5 block rounded-lg border border-blue-200 bg-white px-4 py-3 hover:border-blue-500 focus-visible:ring-2 focus-visible:ring-blue-600"
+          >
+            <span className="block text-sm font-semibold text-blue-700">Professional Certificates</span>
+            <ul className="mt-1 space-y-1 text-sm text-gray-800">
+              <li>Microsoft Full-Stack Developer</li>
+              <li>IBM DevOps and Software Engineering</li>
+            </ul>
+          </a>
+
+          <div className="flex flex-col gap-3 sm:flex-row sm:justify-center sm:gap-4 md:justify-start">
             <a href="#resume" className="btn-primary text-sm sm:text-base text-center">
               My Resume
             </a>
@@ -64,21 +87,6 @@ const Hero: React.FC = () => {
             </a>
           </div>
 
-          <p className="text-gray-600 text-sm leading-relaxed">
-            I am a Microsoft Certified Full Stack Developer with hands-on DevOps experience, building responsive
-            and user-friendly web applications using React, TypeScript, Node.js, and more. Beyond development,
-            I manage Linux-based server infrastructure, CI/CD pipelines, and production deployments. I also have
-            experience developing applications using Unity and React Native. I focus on clean design, accessibility,
-            performance, and reliable infrastructure.
-            <br></br>
-            <br></br>
-            With my Microsoft Full Stack Developer Professional Certificate, I bring expertise in frontend development,
-            backend systems, and DevOps infrastructure — from writing code to deploying and maintaining it in production.
-            I value collaboration and user-centered design, and my background in Computer Science allows me to build
-            full-stack systems that balance functionality, performance, and usability.
-            I’m continuously learning and currently exploring AI integration and emerging technologies
-            to create smarter and more innovative digital experiences.
-          </p>
         </div>
 
       </div>

@@ -8,7 +8,7 @@ export interface Project {
   technologies: string[];
   type: "Owned" | "Contributed";
   role: string;
-  duration: string;
+  duration?: string;
   liveLink?: string;
   githubLink?: string;
 }
@@ -41,6 +41,46 @@ export const projectsData: Project[] = [
   },
 
   {
+    id: 19,
+    title: "NexHRIS – Workforce Management & Payroll SaaS",
+    description:
+      "A multi-tenant HR and payroll platform for Philippine companies, with dedicated workspaces for employee records, scheduling, attendance, and payroll.",
+    fullDescription:
+      "NexHRIS gives Philippine companies dedicated workspaces for employee records, scheduling, timekeeping, payroll, and employee self-service. Guided onboarding helps each company set up its workspace and first HR administrator.<br><br>" +
+      "As project lead, I guide architecture across the Next.js web app, Express API, and Supabase/PostgreSQL data layer. I manage the engineering team, coordinate dependent pull requests, and verify changes against requirements and test results.<br><br>" +
+      "I moved resource-intensive Docker tests from developer workstations to Jenkins on a VPS. Each build starts its own Redis container on a dedicated port and cleans up its resources afterward. This lets concurrent builds run without sharing Redis state or competing for the same port. The pipeline runs type checks, linting, PostgreSQL integration tests, payroll rate validation, and production image builds.<br><br>" +
+      "I also established hosted Supabase staging for database migration validation, with a separate production environment. Before production deployments through Coolify, I coordinate migration order, backup checks, and release gates.",
+    images: [
+      "/images/nexhris-saas/nexhris-saas-1.png",
+      "/images/nexhris-saas/nexhris-saas-2.png",
+      "/images/nexhris-saas/nexhris-saas-3.png",
+      "/images/nexhris-saas/nexhris-saas-4.png",
+      "/images/nexhris-saas/nexhris-saas-5.png",
+      "/images/nexhris-saas/nexhris-saas-6.png",
+      "/images/nexhris-saas/nexhris-saas-7.png",
+      "/images/nexhris-saas/nexhris-saas-8.png",
+      "/images/nexhris-saas/nexhris-saas-9.png",
+      "/images/nexhris-saas/nexhris-saas-10.png",
+      "/images/nexhris-saas/nexhris-saas-11.png",
+      "/images/nexhris-saas/nexhris-saas-12.png",
+      "/images/nexhris-saas/nexhris-saas-13.png",
+      "/images/nexhris-saas/nexhris-saas-14.png",
+      "/images/nexhris-saas/nexhris-saas-15.png",
+      "/images/nexhris-saas/nexhris-saas-16.png",
+      "/images/nexhris-saas/nexhris-saas-17.png"
+    ],
+    technologies: [
+      "Next.js 16", "React 19", "TypeScript", "Tailwind CSS v4",
+      "TanStack Query", "Node.js", "Express 5", "Supabase",
+      "PostgreSQL", "Redis", "Docker", "Jenkins", "Coolify"
+    ],
+    type: "Contributed",
+    role: "Project Lead, NexHRIS Department",
+    liveLink: "https://nexhris-ai.com/",
+    githubLink: "#"
+  },
+
+  {
     id: 12,
     title: "NexVision Payroll – Enterprise HR & Payroll Platform",
     description: "An enterprise-grade payroll and HR management platform built with Next.js 14 and Supabase, featuring NFC-based attendance, semi-monthly payroll processing, and multi-role portals for Admin, Employee, and Intern users.",
@@ -62,6 +102,77 @@ export const projectsData: Project[] = [
     githubLink: "#"
   },
 
+  {
+    id: 15,
+    title: "Soren HRMS – Enterprise HR, Payroll & Workforce Platform",
+    description:
+      "A Philippine-compliant HRMS platform for workforce management, with multi-channel attendance logging through biometric devices and QR-based geofenced check-ins, along with payroll automation and role-based approvals.",
+    fullDescription:
+      "Soren HRMS is a modern enterprise HR and payroll platform built with Next.js 16 and Supabase, designed for Philippine organizations that need reliable workforce management and compliance-friendly payroll workflows. The system supports role-based access for administrators, employees, HR, finance, and supervisors, with modules for attendance tracking, leave and overtime requests, payroll processing, payslip generation, reporting, documents, and operational approvals. Attendance is supported through multiple methods, including biometric verification using face, palm, and fingerprint recognition, as well as QR-based check-in with geofencing and location validation. <br><br> The Admin and HR modules include dashboards, employee management, attendance monitoring, approval workflows, payroll processing, report generation, and audit visibility. The Employee experience includes self-service tools for attendance, requests, payslip viewing, and profile-related operations. <br><br> Built with Next.js 16, React 19, TypeScript, Tailwind CSS, shadcn/ui, Supabase, Zustand, Framer Motion, Recharts, and Vercel.",
+    images: [
+      "/images/soren-hrms/soren-hrms-1.png",
+      "/images/soren-hrms/soren-hrms-2.png",
+      "/images/soren-hrms/soren-hrms-3.png",
+      "/images/soren-hrms/soren-hrms-4.png",
+      "/images/soren-hrms/soren-hrms-5.png",
+      "/images/soren-hrms/soren-hrms-6.png",
+      "/images/soren-hrms/soren-hrms-7.png"
+    ],
+    technologies: ["Next.js 16", "React 19", "TypeScript", "Supabase", "Tailwind CSS", "shadcn/ui", "Zustand", "Framer Motion", "Recharts", "Vercel"],
+    type: "Contributed",
+    role: "Full Stack Developer",
+    duration: "1 months",
+    liveLink: "#",
+    githubLink: "#"
+  },
+
+  {
+    id: 17,
+    title: "ASDEC HRMS – HR & Payroll Platform",
+    description:
+      "A human resource management system for ASDEC that brings attendance tracking, overtime approvals, and payroll processing into one platform.",
+    fullDescription:
+      "ASDEC HRMS is a workforce management platform built with Next.js, TypeScript, and Supabase. It consolidates attendance from biometric devices, mobile GPS, web check-ins, and manual entries into a single review workflow.<br><br> HR teams can review attendance summaries and approve overtime before running payroll. The payroll engine supports Philippine payroll rules and configurable rules.",
+    images: [
+      "/images/asdec-hrms/asdec-hrms-1.png",
+      "/images/asdec-hrms/asdec-hrms-2.png",
+      "/images/asdec-hrms/asdec-hrms-3.png",
+      "/images/asdec-hrms/asdec-hrms-4.png",
+      "/images/asdec-hrms/asdec-hrms-5.png",
+      "/images/asdec-hrms/asdec-hrms-6.png",
+      "/images/asdec-hrms/asdec-hrms-7.png",
+      "/images/asdec-hrms/asdec-hrms-8.png",
+      "/images/asdec-hrms/asdec-hrms-9.png",
+      "/images/asdec-hrms/asdec-hrms-10.png"
+    ],
+    technologies: ["Next.js 16", "React 19", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS v4", "shadcn/ui", "Zustand", "Recharts"],
+    type: "Contributed",
+    role: "Full Stack Developer",
+    liveLink: "https://asdec-hrms.nexvision.info/",
+    githubLink: "#"
+  },
+  {
+    id: 18,
+    title: "Premium Outlets HRMS – Payroll & Sales Incentives",
+    description:
+      "A retail workforce management platform that brings together employee records, attendance, payroll, and sales advisor incentives.",
+    fullDescription:
+      "Premium Outlets HRMS brings employee records, leave, shifts, timesheets, and QR kiosk attendance into one platform alongside payroll and overtime review.<br><br> The sales incentives module tracks commissions, points, and store goals. Administrators can review monthly payouts, filter results by branch or period, and export commission reports as CSV.",
+    images: [
+      "/images/premium-outlets-hrms/premium-outlets-hrms-1.png",
+      "/images/premium-outlets-hrms/premium-outlets-hrms-2.png",
+      "/images/premium-outlets-hrms/premium-outlets-hrms-3.png",
+      "/images/premium-outlets-hrms/premium-outlets-hrms-4.png",
+      "/images/premium-outlets-hrms/premium-outlets-hrms-5.png",
+      "/images/premium-outlets-hrms/premium-outlets-hrms-6.png",
+      "/images/premium-outlets-hrms/premium-outlets-hrms-7.png"
+    ],
+    technologies: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS v4", "shadcn/ui", "Zustand", "Supabase", "Recharts", "Jest", "Playwright", "Vercel"],
+    type: "Contributed",
+    role: "Full Stack Developer",
+    liveLink: "https://premium-outlets-v3.vercel.app/",
+    githubLink: "#"
+  },
   {
     id: 14,
     title: "SDSI – Soren Data Solutions Inc. Company Website",
@@ -105,31 +216,6 @@ export const projectsData: Project[] = [
     duration: "1 month",
     liveLink: "https://kartellem.devrence.com/",
     githubLink: "https://github.com/lawr3ncey/Kartellem-Website"
-  },
-
-  {
-    id: 8,
-    title: "Personal Money Management System",
-    description: "The system allows users to manage their savings, monitor income and expenses, and view transaction history in an intuitive and user-friendly interface.",
-    fullDescription: "This project is a work-in-progress full-stack personal money management system designed to help users track their finances through structured jars, transactions, and activity logs, while providing administrators with full visibility and control through a dedicated admin dashboard. <br><br> The system allows users to manage their savings, monitor income and expenses, and view transaction history in an intuitive and user-friendly interface. On the admin side, the project includes features such as user management, financial analytics, transaction monitoring, notifications, and system activity logs, all presented through a responsive and consistent dashboard layout. <br><br> At its current stage, the project uses MongoDB as a local database for development and testing, enabling rapid iteration and validation of core features. As the project matures, the backend and data layer are planned to be migrated to Supabase, allowing the application to leverage cloud-based authentication, real-time data updates, and improved scalability. <br><br> This project demonstrates my experience in building end-to-end applications, focusing on clean UI/UX, reusable components, responsive layouts, and scalable architecture using React, Node.js, Express, Material-UI, Tailwind CSS, and TypeScript. It also reflects my ability to plan future enhancements while delivering a functional system at each development stage.",
-    images: [
-      "/images/pmms/pmms-1.jpg",
-      "/images/pmms/pmms-2.jpg",
-      "/images/pmms/pmms-3.jpg",
-      "/images/pmms/pmms-4.jpg",
-      "/images/pmms/pmms-5.jpg",
-      "/images/pmms/pmms-6.jpg",
-      "/images/pmms/pmms-7.jpg",
-      "/images/pmms/pmms-8.jpg",
-      "/images/pmms/pmms-9.jpg",
-      "/images/pmms/pmms-10.jpg"
-    ],
-    technologies: ["React.js", "Node.js", "Express", "Material-UI", "Tailwind CSS", "TypeScript", "Supabase"],
-    type: "Owned",
-    role: "Full Stack Developer",
-    duration: "5 months",
-    liveLink: "https://personal-money-management.vercel.app/",
-    githubLink: "https://github.com/lawr3ncey/personal-money-management-system"
   },
 
   {
@@ -214,24 +300,6 @@ export const projectsData: Project[] = [
     duration: "3 months",
     liveLink: "https://una.mojde.space/",
     githubLink: "#"
-  },
-
-  {
-    id: 4,
-    title: "3D Beauty Product Showcase – Technical Challenge Project (Animations and Interactive UI)",
-    description: "A modern interactive hero slider built with React + Swiper.js, featuring smooth 3D animations, scroll-triggered transitions, and a fully responsive mobile view.",
-    fullDescription: "A 3D interactive beauty product showcase built as a technical challenge to exceed company requirements, featuring real-time 3D rendering, smooth user interactions, and performance-focused front-end development. A modern interactive hero slider built with React + Swiper.js, featuring smooth 3D animations, scroll-triggered transitions, and a fully responsive mobile view. This project was developed as part of a challenge to demonstrate animation, responsiveness, and UI design skills.",
-    images: [
-      "/images/beauty-products/bp-1.png",
-      "/images/beauty-products/bp-2.png",
-      "/images/beauty-products/bp-3.png"
-    ],
-    technologies: ["React.js", "Swiper.js", "CSS3", "CSS keyframes"],
-    type: "Contributed",
-    role: "Frontend Developer",
-    duration: "2 months",
-    liveLink: "https://3d-beauty-product.netlify.app/",
-    githubLink: "https://github.com/lawr3ncey/beauty-product-challenge"
   },
 
   {
